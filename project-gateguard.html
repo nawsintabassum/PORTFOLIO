@@ -1,30 +1,674 @@
+
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GateGuard | Nawsin Tabassum</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css"></head><body>
-<nav class="navbar navbar-expand-lg portfolio-nav"><div class="container"><a class="navbar-brand" href="index.html">NT<span>.</span></a><a class="btn btn-nav" href="index.html#projects"><i class="bi bi-arrow-left me-1"></i> All Projects</a></div></nav>
-<main class="detail-page"><section class="detail-hero"><div class="container"><span class="section-kicker">PROJECT CASE STUDY</span><h1>GateGuard</h1><p>Pull Request Gate</p>
-    <a class="btn btn-primary-custom mt-3" href="https://gateguard-git-test-pull-request-gate-guard1.vercel.app/" target="_blank" rel="noopener">Visit Live Project <i class="bi bi-box-arrow-up-right ms-2"></i></a></div></section>
-<section class="section-padding"><div class="container"><div class="row g-5"><div class="col-lg-8"><div class="detail-block"><span class="section-kicker">OVERVIEW</span>
-    <h2>About this project</h2>
-    <p>GateGuard is a web project focused on the pull request review and quality-gate workflow. It represents an exploration of tools and processes that can help teams make software changes more reliable before merging.</p></div>
-    <div class="detail-block"><span class="section-kicker">TECHNOLOGY</span><h2>Main technology stack</h2><p>Project-specific technology details were not supplied. Add the exact technologies used in this project before publishing.</p></div>
-    <div class="detail-block"><span class="section-kicker">DEVELOPMENT</span>
-        <h2>Challenges faced</h2><p>Designing a clear workflow around pull request checks and presenting development information in an understandable interface.</p></div>
-        <div class="detail-block"><span class="section-kicker">NEXT STEPS</span><h2>Future improvements</h2>
-            <p>Add a detailed list of checks, richer status reporting, team-oriented workflows, and expanded documentation.</p></div></div>
-<div class="col-lg-4"><aside class="detail-sidebar"><h3>Project Links</h3>
-    <a class="detail-side-link" href="https://gateguard-git-test-pull-request-gate-guard1.vercel.app/" target="_blank" rel="noopener"><i class="bi bi-globe2"></i> Live Project <i class="bi bi-arrow-up-right ms-auto"></i></a>
-    <a class="detail-side-link" href="https://github.com/nawsintabassum" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub Profile <i class="bi bi-arrow-up-right ms-auto"></i></a>
-    <p class="detail-disclaimer">A dedicated repository URL for this project was not included in the supplied information. The GitHub link currently opens the profile.</p>
-    <hr>
-    <h3>Project Preview</h3>
-    <div class="detail-preview"><i class="bi bi-window"></i><strong>GateGuard</strong><span>Live preview available through the project link.</span></div>
-    <a href="index.html#contact" class="btn btn-primary-custom w-100 mt-4">Discuss This Project</a>
-</aside>
-</div></div></div></section></main>
-<footer class="site-footer"><div class="container"><div class="footer-bottom mt-0 border-0 pt-0"><span>© <span id="year"></span> Nawsin Tabassum.</span><a href="index.html">Back to Portfolio ↑</a></div></div></footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="GateGuard - Software Quality Monitoring and Quality Gate Management Platform by Nawsin Tabassum.">
+    <meta name="author" content="Nawsin Tabassum">
+
+    <title>GateGuard | Nawsin Tabassum</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg portfolio-nav">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                NT<span>.</span>
+            </a>
+
+            <a class="btn btn-nav" href="index.html#projects">
+                <i class="bi bi-arrow-left me-1"></i>
+                All Projects
+            </a>
+
+        </div>
+    </nav>
+
+
+    <main class="detail-page">
+
+        <!-- Hero Section -->
+        <section class="detail-hero">
+            <div class="container">
+
+                <span class="section-kicker">PROJECT CASE STUDY</span>
+
+                <h1>GateGuard</h1>
+
+                <p>
+                    Software Quality Monitoring &amp; Quality Gate Management Platform
+                </p>
+
+                <div class="d-flex flex-wrap gap-2 mt-4">
+
+                    <a
+                        class="btn btn-primary-custom"
+                        href="https://gateguard-git-test-pull-request-gate-guard1.vercel.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Visit Live Project
+                        <i class="bi bi-box-arrow-up-right ms-2"></i>
+                    </a>
+
+                    <a
+                        class="btn btn-outline-dark"
+                        href="https://github.com/nawsintabassum/GateGuard414"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i class="bi bi-github me-2"></i>
+                        View Source Code
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Project Details -->
+        <section class="section-padding">
+            <div class="container">
+
+                <div class="row g-5">
+
+                    <!-- Main Content -->
+                    <div class="col-lg-8">
+
+                        <!-- Overview -->
+                        <div class="detail-block">
+
+                            <span class="section-kicker">OVERVIEW</span>
+
+                            <h2>About This Project</h2>
+
+                            <p>
+                                GateGuard is a Software Quality Monitoring and Quality
+                                Gate Management Platform designed to help development
+                                teams evaluate code quality, monitor testing performance,
+                                identify security risks, and make better release decisions.
+                            </p>
+
+                            <p>
+                                By integrating with GitHub repositories and CI/CD
+                                workflows, GateGuard brings important software quality
+                                information into one centralized dashboard. It helps
+                                development teams identify potential issues before
+                                changes move further through the software delivery
+                                pipeline.
+                            </p>
+
+                            <p>
+                                The platform focuses on making software quality
+                                measurable, understandable, and actionable.
+                            </p>
+
+                        </div>
+
+
+                        <!-- Key Features -->
+                        <div class="detail-block">
+
+                            <span class="section-kicker">KEY FEATURES</span>
+
+                            <h2>What GateGuard Offers</h2>
+
+                            <div class="row g-3 mt-2">
+
+                                <div class="col-md-6">
+                                    <div class="p-3 border rounded-3 h-100">
+                                        <h5>
+                                            <i class="bi bi-github me-2"></i>
+                                            GitHub Integration
+                                        </h5>
+                                        <p class="mb-0">
+                                            Connect GitHub accounts and repositories,
+                                            link repositories to projects, and monitor
+                                            project-related quality analysis.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="p-3 border rounded-3 h-100">
+                                        <h5>
+                                            <i class="bi bi-speedometer2 me-2"></i>
+                                            Quality Dashboard
+                                        </h5>
+                                        <p class="mb-0">
+                                            Monitor test coverage, test pass rate,
+                                            ESLint errors, dependency vulnerabilities,
+                                            and overall quality score.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="p-3 border rounded-3 h-100">
+                                        <h5>
+                                            <i class="bi bi-clock-history me-2"></i>
+                                            Analysis History
+                                        </h5>
+                                        <p class="mb-0">
+                                            Review previous analysis results,
+                                            historical findings, and compare
+                                            quality assessments across sessions.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="p-3 border rounded-3 h-100">
+                                        <h5>
+                                            <i class="bi bi-sliders me-2"></i>
+                                            Configurable Quality Rules
+                                        </h5>
+                                        <p class="mb-0">
+                                            Set quality requirements using configurable
+                                            thresholds for coverage, test results,
+                                            linting errors, and vulnerabilities.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="p-3 border rounded-3 h-100">
+                                        <h5>
+                                            <i class="bi bi-shield-check me-2"></i>
+                                            CI/CD Quality Gate
+                                        </h5>
+                                        <p class="mb-0">
+                                            Use GitHub Actions to collect quality
+                                            metrics and evaluate whether a build
+                                            passes or fails configured quality rules.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="p-3 border rounded-3 h-100">
+                                        <h5>
+                                            <i class="bi bi-stars me-2"></i>
+                                            AI-Assisted Explanation
+                                        </h5>
+                                        <p class="mb-0">
+                                            Use Google's Gemini API, when configured,
+                                            to explain software analysis findings
+                                            in a more understandable way.
+                                        </p>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Quality Rules -->
+                        <div class="detail-block">
+
+                            <span class="section-kicker">QUALITY STANDARDS</span>
+
+                            <h2>Default Quality Thresholds</h2>
+
+                            <p>
+                                GateGuard provides default quality requirements
+                                that help teams evaluate whether a project meets
+                                their expected standards.
+                            </p>
+
+                            <div class="table-responsive mt-3">
+
+                                <table class="table table-bordered align-middle">
+
+                                    <thead>
+                                        <tr>
+                                            <th>Quality Metric</th>
+                                            <th>Default Requirement</th>
+                                        </tr>
+                                    </thead>
+
+                                    <tbody>
+                                        <tr>
+                                            <td>Test Coverage</td>
+                                            <td>At least 80%</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Test Pass Rate</td>
+                                            <td>At least 95%</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>ESLint Errors</td>
+                                            <td>Maximum 0</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Critical/High Vulnerabilities</td>
+                                            <td>Maximum 0</td>
+                                        </tr>
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Technology Stack -->
+                        <div class="detail-block">
+
+                            <span class="section-kicker">TECHNOLOGY</span>
+
+                            <h2>Technology Stack</h2>
+
+                            <p>
+                                GateGuard uses a modern full-stack architecture
+                                with a React-based frontend, an Express backend,
+                                MongoDB database, and GitHub Actions integration.
+                            </p>
+
+                            <div class="table-responsive mt-3">
+
+                                <table class="table table-bordered align-middle">
+
+                                    <thead>
+                                        <tr>
+                                            <th>Layer</th>
+                                            <th>Technologies</th>
+                                        </tr>
+                                    </thead>
+
+                                    <tbody>
+
+                                        <tr>
+                                            <td>Frontend</td>
+                                            <td>React, TypeScript, Vite</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>UI &amp; Styling</td>
+                                            <td>Tailwind CSS, CSS, Lucide Icons</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Data Visualization</td>
+                                            <td>Recharts</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Backend</td>
+                                            <td>Node.js, Express.js, TypeScript</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Database</td>
+                                            <td>MongoDB, Mongoose</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Authentication</td>
+                                            <td>JWT, bcrypt</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Integrations</td>
+                                            <td>GitHub OAuth, Google OAuth</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>AI Service</td>
+                                            <td>Google Gemini API</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>CI/CD</td>
+                                            <td>GitHub Actions</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Deployment</td>
+                                            <td>Vercel</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Development Workflow -->
+                        <div class="detail-block">
+
+                            <span class="section-kicker">WORKFLOW</span>
+
+                            <h2>How GateGuard Works</h2>
+
+                            <ol class="mt-3">
+
+                                <li class="mb-2">
+                                    A developer pushes code or creates a pull request.
+                                </li>
+
+                                <li class="mb-2">
+                                    GitHub Actions runs the configured CI workflow.
+                                </li>
+
+                                <li class="mb-2">
+                                    The workflow collects available test and
+                                    software quality metrics.
+                                </li>
+
+                                <li class="mb-2">
+                                    The collected results are submitted to the
+                                    GateGuard API.
+                                </li>
+
+                                <li class="mb-2">
+                                    GateGuard evaluates the results against
+                                    configured quality rules.
+                                </li>
+
+                                <li class="mb-2">
+                                    The quality gate returns a PASS or FAIL
+                                    decision.
+                                </li>
+
+                            </ol>
+
+                        </div>
+
+
+                        <!-- Challenges -->
+                        <div class="detail-block">
+
+                            <span class="section-kicker">DEVELOPMENT</span>
+
+                            <h2>Challenges &amp; Learning</h2>
+
+                            <p>
+                                Building GateGuard involves coordinating multiple
+                                parts of a software quality workflow. Important
+                                engineering challenges include:
+                            </p>
+
+                            <ul>
+
+                                <li class="mb-2">
+                                    Integrating GitHub repositories with the
+                                    application workflow.
+                                </li>
+
+                                <li class="mb-2">
+                                    Collecting and organizing quality metrics
+                                    from CI/CD processes.
+                                </li>
+
+                                <li class="mb-2">
+                                    Evaluating multiple quality conditions
+                                    consistently.
+                                </li>
+
+                                <li class="mb-2">
+                                    Managing authentication and protected
+                                    backend API routes.
+                                </li>
+
+                                <li class="mb-2">
+                                    Presenting quality information through
+                                    clear dashboards and visualizations.
+                                </li>
+
+                            </ul>
+
+                            <p>
+                                This project provides practical experience
+                                with full-stack development, API integration,
+                                database management, authentication, and
+                                automated software quality workflows.
+                            </p>
+
+                        </div>
+
+
+                        <!-- Security -->
+                        <div class="detail-block">
+
+                            <span class="section-kicker">SECURITY</span>
+
+                            <h2>Security Practices</h2>
+
+                            <ul>
+
+                                <li class="mb-2">
+                                    Password hashing using bcrypt.
+                                </li>
+
+                                <li class="mb-2">
+                                    JWT-based authentication.
+                                </li>
+
+                                <li class="mb-2">
+                                    Protected backend API routes.
+                                </li>
+
+                                <li class="mb-2">
+                                    Environment-based secret configuration.
+                                </li>
+
+                                <li class="mb-2">
+                                    GitHub OAuth integration.
+                                </li>
+
+                                <li class="mb-2">
+                                    Dependency vulnerability monitoring.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+
+                        <!-- Future Improvements -->
+                        <div class="detail-block">
+
+                            <span class="section-kicker">NEXT STEPS</span>
+
+                            <h2>Future Improvements</h2>
+
+                            <p>
+                                Potential future improvements for GateGuard include:
+                            </p>
+
+                            <ul>
+
+                                <li class="mb-2">
+                                    More detailed quality reports and downloadable
+                                    analysis summaries.
+                                </li>
+
+                                <li class="mb-2">
+                                    Additional CI/CD platform integrations.
+                                </li>
+
+                                <li class="mb-2">
+                                    More customizable quality rules for different
+                                    project types.
+                                </li>
+
+                                <li class="mb-2">
+                                    Improved historical analytics and project
+                                    comparison tools.
+                                </li>
+
+                                <li class="mb-2">
+                                    Expanded AI-assisted recommendations for
+                                    resolving detected quality issues.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Sidebar -->
+                    <div class="col-lg-4">
+
+                        <aside class="detail-sidebar">
+
+                            <h3>Project Links</h3>
+
+                            <a
+                                class="detail-side-link"
+                                href="https://gateguard-git-test-pull-request-gate-guard1.vercel.app/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <i class="bi bi-globe2"></i>
+                                Live Project
+                                <i class="bi bi-arrow-up-right ms-auto"></i>
+                            </a>
+
+                            <a
+                                class="detail-side-link"
+                                href="https://github.com/nawsintabassum/GateGuard414"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <i class="bi bi-github"></i>
+                                GitHub Repository
+                                <i class="bi bi-arrow-up-right ms-auto"></i>
+                            </a>
+
+                            <hr>
+
+                            <h3>Project Information</h3>
+
+                            <div class="mb-3">
+                                <small class="text-muted d-block">Project Name</small>
+                                <strong>GateGuard</strong>
+                            </div>
+
+                            <div class="mb-3">
+                                <small class="text-muted d-block">Category</small>
+                                <strong>Software Quality Monitoring</strong>
+                            </div>
+
+                            <div class="mb-3">
+                                <small class="text-muted d-block">Architecture</small>
+                                <strong>Full-Stack Web Application</strong>
+                            </div>
+
+                            <div class="mb-3">
+                                <small class="text-muted d-block">Deployment</small>
+                                <strong>Vercel</strong>
+                            </div>
+
+                            <hr>
+
+                            <h3>Technologies</h3>
+
+                            <div class="d-flex flex-wrap gap-2 mt-3">
+
+                                <span class="badge text-bg-light">React</span>
+                                <span class="badge text-bg-light">TypeScript</span>
+                                <span class="badge text-bg-light">Vite</span>
+                                <span class="badge text-bg-light">Tailwind CSS</span>
+                                <span class="badge text-bg-light">Node.js</span>
+                                <span class="badge text-bg-light">Express.js</span>
+                                <span class="badge text-bg-light">MongoDB</span>
+                                <span class="badge text-bg-light">Mongoose</span>
+                                <span class="badge text-bg-light">JWT</span>
+                                <span class="badge text-bg-light">Recharts</span>
+                                <span class="badge text-bg-light">Gemini API</span>
+                                <span class="badge text-bg-light">GitHub Actions</span>
+
+                            </div>
+
+                            <hr>
+
+                            <h3>Project Preview</h3>
+
+                            <div class="detail-preview">
+
+                                <i class="bi bi-shield-check"></i>
+
+                                <strong>GateGuard</strong>
+
+                                <span>
+                                    Software Quality Monitoring &amp;
+                                    Quality Gate Management Platform.
+                                </span>
+
+                            </div>
+
+                            <a
+                                href="index.html#contact"
+                                class="btn btn-primary-custom w-100 mt-4"
+                            >
+                                Discuss This Project
+                            </a>
+
+                        </aside>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-bottom mt-0 border-0 pt-0">
+
+                <span>
+                    © <span id="year"></span> Nawsin Tabassum.
+                </span>
+
+                <a href="index.html">
+                    Back to Portfolio ↑
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
