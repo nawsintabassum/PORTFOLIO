@@ -1,33 +1,715 @@
+
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Al-Quran | Nawsin Tabassum</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css"></head><body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Al-Quran | Nawsin Tabassum</title>
+
+    <meta name="description"
+        content="Al-Quran - A digital Quran platform with Quran reading, Bengali translation, audio recitation, bookmarks, Tasbih and Islamic learning features.">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        .project-tech-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        .project-tech-table th,
+        .project-tech-table td {
+            padding: 14px 16px;
+            border-bottom: 1px solid rgba(255,255,255,.09);
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        .project-tech-table th {
+            background: rgba(139,92,246,.15);
+            color: #c4b5fd;
+        }
+
+        .project-tech-table td {
+            background: rgba(255,255,255,.025);
+            color: #d1d5db;
+        }
+
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 22px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 16px;
+            border: 1px solid rgba(255,255,255,.09);
+            border-radius: 12px;
+            background: rgba(255,255,255,.025);
+        }
+
+        .feature-item i {
+            color: #a78bfa;
+            font-size: 21px;
+        }
+
+        .feature-item strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .feature-item span {
+            color: #a1a1aa;
+            font-size: 13px;
+        }
+
+        .stack-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .stack-tags span {
+            padding: 8px 14px;
+            border: 1px solid rgba(167,139,250,.3);
+            border-radius: 30px;
+            color: #c4b5fd;
+            background: rgba(139,92,246,.09);
+            font-size: 13px;
+        }
+
+        .detail-preview {
+            min-height: 150px;
+        }
+
+        @media(max-width: 576px) {
+            .feature-list {
+                grid-template-columns: 1fr;
+            }
+
+            .project-tech-table th,
+            .project-tech-table td {
+                padding: 10px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
 <nav class="navbar navbar-expand-lg portfolio-nav">
-    <div class="container"><a class="navbar-brand" href="index.html">NT<span>.</span></a>
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            NT<span>.</span>
+        </a>
+
         <a class="btn btn-nav" href="index.html#projects">
-            <i class="bi bi-arrow-left me-1"></i> All Projects</a></div></nav>
-<main class="detail-page"><section class="detail-hero"><div class="container"><span class="section-kicker">PROJECT CASE STUDY</span><h1>Al-Quran</h1>
-    <p>Digital Quran Website</p><a class="btn btn-primary-custom mt-3" href="https://al-quran9.netlify.app" target="_blank" rel="noopener">Visit Live Project <i class="bi bi-box-arrow-up-right ms-2"></i></a></div></section>
-<section class="section-padding"><div class="container"><div class="row g-5"><div class="col-lg-8"><div class="detail-block"><span class="section-kicker">OVERVIEW</span><h2>About this project</h2>
-    <p>Al-Quran is a digital Quran website intended to make Quran-related content accessible through a web interface.</p>
-</div><div class="detail-block">
-    <span class="section-kicker">TECHNOLOGY</span><h2>Main technology stack</h2><p>The exact project technology stack was not supplied. Update this section with the technologies used in your repository.</p></div>
-    <div class="detail-block"><span class="section-kicker">DEVELOPMENT</span><h2>Challenges faced</h2>
-        <p>Presenting religious content in a readable and respectful interface across different screen sizes.</p></div><div class="detail-block"><span class="section-kicker">NEXT STEPS</span><h2>Future improvements</h2>
-        <p>Improve accessibility, add more reading preferences, and expand useful Quran-reading features while ensuring content accuracy.</p>
-    </div></div>
-<div class="col-lg-4"><aside class="detail-sidebar"><h3>Project Links</h3>
-    <a class="detail-side-link" href="https://al-quran9.netlify.app" target="_blank" rel="noopener"><i class="bi bi-globe2"></i> Live Project <i class="bi bi-arrow-up-right ms-auto"></i></a>
-    <a class="detail-side-link" href="https://github.com/nawsintabassum" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub Profile <i class="bi bi-arrow-up-right ms-auto"></i></a>
-    <p class="detail-disclaimer">A dedicated repository URL for this project was not included in the supplied information. The GitHub link currently opens the profile.</p><hr><h3>Project Preview</h3>
-    <div class="detail-preview"><i class="bi bi-window"></i>
-        <strong>Al-Quran</strong>
-        <span>Live preview available through the project link.</span></div><a href="index.html#contact" class="btn btn-primary-custom w-100 mt-4">Discuss This Project</a></aside></div></div>
-    </div></section></main>
-<footer class="site-footer"><div class="container"><div class="footer-bottom mt-0 border-0 pt-0"><span>© <span id="year"></span> Nawsin Tabassum.</span>
-    <a href="index.html">Back to Portfolio ↑</a></div></div></footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+            <i class="bi bi-arrow-left me-1"></i>
+            All Projects
+        </a>
+
+    </div>
+</nav>
+
+
+<main class="detail-page">
+
+    <!-- Project Hero -->
+    <section class="detail-hero">
+        <div class="container">
+
+            <span class="section-kicker">PROJECT CASE STUDY · 04</span>
+
+            <h1>Al-Quran</h1>
+
+            <p>
+                A Digital Quran Platform for Reading,
+                Listening and Islamic Learning.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mt-4">
+
+                <a class="btn btn-primary-custom"
+                   href="https://al-quran9.netlify.app"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Visit Live Project
+                    <i class="bi bi-box-arrow-up-right ms-2"></i>
+                </a>
+
+                <a class="btn btn-nav"
+                   href="https://github.com/nawsintabassum/Al-Quran"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <i class="bi bi-github me-2"></i>
+                    GitHub Repository
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Project Details -->
+    <section class="section-padding">
+        <div class="container">
+
+            <div class="row g-5">
+
+                <!-- Main Content -->
+                <div class="col-lg-8">
+
+                    <!-- Overview -->
+                    <div class="detail-block">
+
+                        <span class="section-kicker">OVERVIEW</span>
+
+                        <h2>About This Project</h2>
+
+                        <p>
+                            Al-Quran, also presented as Noor Quran,
+                            is a digital Islamic platform designed
+                            to make Quran reading, listening and
+                            daily worship activities more accessible
+                            through a user-friendly web interface.
+                        </p>
+
+                        <p>
+                            The platform provides access to 114 Surahs,
+                            Arabic Quranic text, Bengali translations
+                            and audio recitations. Users can bookmark
+                            their favourite Quranic readings, save
+                            reading progress and personalize their
+                            reading experience.
+                        </p>
+
+                        <p>
+                            In addition to Quran reading, the website
+                            includes a digital Tasbih, Allah's 99 names,
+                            daily worship tracking and personal
+                            reading settings.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Key Features -->
+                    <div class="detail-block">
+
+                        <span class="section-kicker">FEATURES</span>
+
+                        <h2>Key Features</h2>
+
+                        <p>
+                            The platform combines Quran reading,
+                            audio recitation and useful Islamic
+                            lifestyle features in one place.
+                        </p>
+
+                        <div class="feature-list">
+
+                            <div class="feature-item">
+                                <i class="bi bi-book"></i>
+                                <div>
+                                    <strong>Quran Reading</strong>
+                                    <span>
+                                        Browse 114 Surahs and read
+                                        Quranic verses.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-translate"></i>
+                                <div>
+                                    <strong>Bengali Translation</strong>
+                                    <span>
+                                        Read Arabic Quranic text
+                                        with Bengali translation.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-volume-up"></i>
+                                <div>
+                                    <strong>Audio Recitation</strong>
+                                    <span>
+                                        Listen to Quran recitation
+                                        and select a reciter.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-bookmark-star"></i>
+                                <div>
+                                    <strong>Bookmark System</strong>
+                                    <span>
+                                        Save favourite Surahs and
+                                        Quranic reading positions.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-graph-up-arrow"></i>
+                                <div>
+                                    <strong>Reading Progress</strong>
+                                    <span>
+                                        Keep track of reading
+                                        progress on the device.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-fingerprint"></i>
+                                <div>
+                                    <strong>Digital Tasbih</strong>
+                                    <span>
+                                        Count daily Dhikr and
+                                        track personal sessions.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-stars"></i>
+                                <div>
+                                    <strong>Allah's 99 Names</strong>
+                                    <span>
+                                        Explore names, meanings,
+                                        favourites and learning quiz.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-moon-stars"></i>
+                                <div>
+                                    <strong>Reading Customization</strong>
+                                    <span>
+                                        Switch themes and adjust
+                                        Arabic font size.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-calendar-check"></i>
+                                <div>
+                                    <strong>Daily Worship Tracking</strong>
+                                    <span>
+                                        Track daily worship tasks
+                                        and personal activity.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-database"></i>
+                                <div>
+                                    <strong>Local Data Storage</strong>
+                                    <span>
+                                        Save bookmarks, preferences
+                                        and progress using LocalStorage.
+                                    </span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Technology Stack -->
+                    <div class="detail-block">
+
+                        <span class="section-kicker">TECHNOLOGY</span>
+
+                        <h2>Main Technology Stack</h2>
+
+                        <p>
+                            The project is developed using
+                            frontend web technologies without
+                            requiring a custom backend server.
+                        </p>
+
+                        <div class="table-responsive">
+
+                            <table class="project-tech-table">
+
+                                <thead>
+                                    <tr>
+                                        <th>Layer</th>
+                                        <th>Technologies</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>Structure</td>
+                                        <td>HTML5</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Styling</td>
+                                        <td>CSS3, Bootstrap 5.3.3</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Frontend Logic</td>
+                                        <td>Vanilla JavaScript (ES6+)</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>UI Icons</td>
+                                        <td>Bootstrap Icons</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Fonts</td>
+                                        <td>Google Fonts</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>API Integration</td>
+                                        <td>AlQuran Cloud API</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Browser Storage</td>
+                                        <td>LocalStorage API</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Audio</td>
+                                        <td>HTML5 Audio / Online Audio Sources</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Deployment</td>
+                                        <td>Netlify</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Version Control</td>
+                                        <td>Git and GitHub</td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                        <div class="stack-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Bootstrap</span>
+                            <span>JavaScript</span>
+                            <span>REST API</span>
+                            <span>LocalStorage</span>
+                            <span>Netlify</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- API and Data Management -->
+                    <div class="detail-block">
+
+                        <span class="section-kicker">DATA & INTEGRATION</span>
+
+                        <h2>API Integration & Data Management</h2>
+
+                        <p>
+                            The website uses the AlQuran Cloud API
+                            to retrieve Quranic Arabic text,
+                            Bengali translations and related
+                            Quran content.
+                        </p>
+
+                        <p>
+                            Browser LocalStorage is used to maintain
+                            user-specific information such as
+                            bookmarks, favourite names, reading
+                            progress, Tasbih sessions and preferences.
+                        </p>
+
+                        <p>
+                            This approach allows users to access
+                            their saved information on the same
+                            browser without requiring an account
+                            or a separate backend database.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Challenges -->
+                    <div class="detail-block">
+
+                        <span class="section-kicker">DEVELOPMENT</span>
+
+                        <h2>Challenges Faced</h2>
+
+                        <ul>
+                            <li class="mb-3">
+                                Integrating Quranic content and
+                                translations from an external API.
+                            </li>
+
+                            <li class="mb-3">
+                                Designing a readable interface
+                                for Arabic and Bengali text.
+                            </li>
+
+                            <li class="mb-3">
+                                Implementing audio recitation
+                                with external audio sources.
+                            </li>
+
+                            <li class="mb-3">
+                                Managing bookmarks, reading progress
+                                and user preferences with LocalStorage.
+                            </li>
+
+                            <li class="mb-3">
+                                Creating a responsive interface
+                                for desktop and mobile devices.
+                            </li>
+
+                            <li>
+                                Maintaining a respectful and
+                                accessible experience for Quran reading.
+                            </li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- Future Improvements -->
+                    <div class="detail-block">
+
+                        <span class="section-kicker">NEXT STEPS</span>
+
+                        <h2>Future Improvements</h2>
+
+                        <p>
+                            Some potential improvements for future
+                            versions of this project include:
+                        </p>
+
+                        <ul>
+                            <li class="mb-2">
+                                Add more verified Quran translations.
+                            </li>
+
+                            <li class="mb-2">
+                                Improve audio playback controls
+                                and recitation options.
+                            </li>
+
+                            <li class="mb-2">
+                                Add cloud synchronization for
+                                bookmarks and reading progress.
+                            </li>
+
+                            <li class="mb-2">
+                                Introduce more accessibility
+                                and reading customization options.
+                            </li>
+
+                            <li>
+                                Improve offline reading support
+                                and Progressive Web App capabilities.
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+
+                    <aside class="detail-sidebar">
+
+                        <h3>Project Links</h3>
+
+                        <a class="detail-side-link"
+                           href="https://al-quran9.netlify.app"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="bi bi-globe2"></i>
+                            Live Project
+                            <i class="bi bi-arrow-up-right ms-auto"></i>
+                        </a>
+
+                        <a class="detail-side-link"
+                           href="https://github.com/nawsintabassum/Al-Quran"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="bi bi-github"></i>
+                            GitHub Repository
+                            <i class="bi bi-arrow-up-right ms-auto"></i>
+                        </a>
+
+
+                        <hr>
+
+                        <h3>Project Information</h3>
+
+                        <div class="mb-3">
+                            <small class="text-secondary">
+                                PROJECT NAME
+                            </small>
+                            <p class="mb-0">Al-Quran / Noor Quran</p>
+                        </div>
+
+                        <div class="mb-3">
+                            <small class="text-secondary">
+                                CATEGORY
+                            </small>
+                            <p class="mb-0">Islamic Web Application</p>
+                        </div>
+
+                        <div class="mb-3">
+                            <small class="text-secondary">
+                                DEVELOPMENT TYPE
+                            </small>
+                            <p class="mb-0">Frontend Web Development</p>
+                        </div>
+
+                        <div class="mb-3">
+                            <small class="text-secondary">
+                                TECHNOLOGY
+                            </small>
+                            <p class="mb-0">
+                                HTML, CSS, Bootstrap, JavaScript
+                            </p>
+                        </div>
+
+                        <div class="mb-3">
+                            <small class="text-secondary">
+                                DATA STORAGE
+                            </small>
+                            <p class="mb-0">Browser LocalStorage</p>
+                        </div>
+
+                        <div class="mb-3">
+                            <small class="text-secondary">
+                                DEPLOYMENT
+                            </small>
+                            <p class="mb-0">Netlify</p>
+                        </div>
+
+
+                        <hr>
+
+                        <h3>Project Preview</h3>
+
+                        <div class="detail-preview">
+
+                            <i class="bi bi-book-half"></i>
+
+                            <strong>Al-Quran</strong>
+
+                            <span>
+                                Quran reading, audio recitation
+                                and Islamic lifestyle platform.
+                            </span>
+
+                        </div>
+
+                        <a href="https://al-quran9.netlify.app"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-primary-custom w-100 mt-4">
+
+                            Explore Website
+                            <i class="bi bi-arrow-up-right ms-2"></i>
+
+                        </a>
+
+                        <a href="index.html#contact"
+                           class="btn btn-nav w-100 mt-3">
+
+                            Discuss This Project
+
+                        </a>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+
+<!-- Footer -->
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="footer-bottom mt-0 border-0 pt-0">
+
+            <span>
+                © <span id="year"></span> Nawsin Tabassum.
+            </span>
+
+            <a href="index.html">
+                Back to Portfolio ↑
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
